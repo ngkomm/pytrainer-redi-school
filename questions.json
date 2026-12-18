@@ -1,0 +1,347 @@
+[
+    {
+        "id": 1,
+        "topic": "Python Basics",
+        "level": "Beginner",
+        "type": "Quiz",
+        "question": "A dataset contains 250 records. Which Python data type is used for the value 250?",
+        "options": [
+            "str",
+            "int",
+            "bool",
+            "list"
+        ],
+        "correct_answer": "int",
+        "explanation": "The value 250 is a whole number, so Python treats it as an integer (int)."
+    },
+    {
+        "id": 2,
+        "topic": "Python Basics",
+        "level": "Beginner",
+        "type": "Quiz",
+        "question": "Which data type is used to store a value such as 125.5, for example an average sales value?",
+        "options": [
+            "int",
+            "float",
+            "str",
+            "bool"
+        ],
+        "correct_answer": "float",
+        "explanation": "A number with a decimal point is usually stored as a float in Python."
+    },
+    {
+        "id": 3,
+        "topic": "Python Basics",
+        "level": "Beginner",
+        "type": "Quiz",
+        "question": "Which Python data type represents True or False, for example whether a record is valid?",
+        "options": [
+            "str",
+            "int",
+            "bool",
+            "float"
+        ],
+        "correct_answer": "bool",
+        "explanation": "The bool type represents one of two logical values: True or False."
+    },
+    {
+        "id": 4,
+        "topic": "Python Basics",
+        "level": "Beginner",
+        "type": "Practice",
+        "question": "A dataset contains 250 records. Write a Python command that assigns the value 250 to a variable named record_count.",
+        "accepted_answers": [
+            "record_count = 250"
+        ],
+        "explanation": "The assignment operator = stores the integer value 250 in the variable record_count."
+    },
+    {
+        "id": 5,
+        "topic": "Python Basics",
+        "level": "Intermediate",
+        "type": "Quiz",
+        "question": "A variable total_sales contains 840 and number_of_months contains 12. Which expression calculates the average monthly sales?",
+        "options": [
+            "total_sales + number_of_months",
+            "total_sales / number_of_months",
+            "total_sales // 12 == number_of_months",
+            "str(total_sales)"
+        ],
+        "correct_answer": "total_sales / number_of_months",
+        "explanation": "Average = total divided by the number of periods. The / operator performs division in Python."
+    },
+    {
+        "id": 6,
+        "topic": "Python Basics",
+        "level": "Intermediate",
+        "type": "Quiz",
+        "question": "What does the expression sales >= 100 check?",
+        "options": [
+            "Whether sales is less than 100",
+            "Whether sales equals 100 only",
+            "Whether sales is at least 100",
+            "Whether sales is a string"
+        ],
+        "correct_answer": "Whether sales is at least 100",
+        "explanation": "The >= operator checks whether the left-hand value is greater than or equal to the right-hand value."
+    },
+    {
+        "id": 7,
+        "topic": "Python Basics",
+        "level": "Intermediate",
+        "type": "Quiz",
+        "question": "A column contains numeric values stored as strings. Which function converts the string '25' to an integer?",
+        "options": [
+            "str('25')",
+            "int('25')",
+            "bool('25')",
+            "list('25')"
+        ],
+        "correct_answer": "int('25')",
+        "explanation": "The int() function converts a suitable numeric string into an integer."
+    },
+    {
+        "id": 8,
+        "topic": "Python Basics",
+        "level": "Intermediate",
+        "type": "Practice",
+        "question": "Write an expression that calculates average_sales by dividing total_sales by number_of_months.",
+        "accepted_answers": [
+            "average_sales = total_sales / number_of_months"
+        ],
+        "explanation": "The expression divides the total by the number of months and assigns the result to average_sales."
+    },
+    {
+        "id": 9,
+        "topic": "Collections",
+        "level": "Beginner",
+        "type": "Quiz",
+        "question": "Which Python data structure is suitable for storing several monthly sales figures in order?",
+        "options": [
+            "list",
+            "bool",
+            "int",
+            "float"
+        ],
+        "correct_answer": "list",
+        "explanation": "A list stores multiple items in a defined order and can be changed."
+    },
+    {
+        "id": 10,
+        "topic": "Collections",
+        "level": "Beginner",
+        "type": "Quiz",
+        "question": "If sales = [120, 150, 90], what is the value of sales[0]?",
+        "options": [
+            "120",
+            "150",
+            "90",
+            "0"
+        ],
+        "correct_answer": "120",
+        "explanation": "Python list indexing starts at 0, so sales[0] is the first item."
+    },
+    {
+        "id": 11,
+        "topic": "Collections",
+        "level": "Beginner",
+        "type": "Quiz",
+        "question": "Which list method adds the value 200 to the end of a list named sales?",
+        "options": [
+            "sales.add(200)",
+            "sales.append(200)",
+            "sales.insert_end(200)",
+            "sales.push(200)"
+        ],
+        "correct_answer": "sales.append(200)",
+        "explanation": "The append() method adds one item to the end of a list."
+    },
+    {
+        "id": 12,
+        "topic": "Collections",
+        "level": "Beginner",
+        "type": "Practice",
+        "question": "Write a Python command that adds the value 150 to the end of a list named sales.",
+        "accepted_answers": [
+            "sales.append(150)"
+        ],
+        "explanation": "The append() method adds 150 as a new final item in the sales list."
+    },
+    {
+        "id": 13,
+        "topic": "Control Flow & Functions",
+        "level": "Beginner",
+        "type": "Quiz",
+        "question": "Which Python statement can run a block of code only when sales is greater than 100?",
+        "options": [
+            "for sales > 100:",
+            "if sales > 100:",
+            "def sales > 100:",
+            "return sales > 100"
+        ],
+        "correct_answer": "if sales > 100:",
+        "explanation": "An if statement runs its indented block when its condition is True."
+    },
+    {
+        "id": 14,
+        "topic": "Control Flow & Functions",
+        "level": "Beginner",
+        "type": "Quiz",
+        "question": "Which loop is commonly used to process each value in a list of sales figures?",
+        "options": [
+            "if",
+            "for",
+            "def",
+            "return"
+        ],
+        "correct_answer": "for",
+        "explanation": "A for loop iterates over items in a list or another iterable."
+    },
+    {
+        "id": 15,
+        "topic": "Control Flow & Functions",
+        "level": "Beginner",
+        "type": "Quiz",
+        "question": "What does the return statement do inside a function that calculates total sales?",
+        "options": [
+            "Repeats the function forever",
+            "Sends a result back to the caller",
+            "Prints every list item",
+            "Imports a library"
+        ],
+        "correct_answer": "Sends a result back to the caller",
+        "explanation": "return ends the function call and provides a value to the code that called it."
+    },
+    {
+        "id": 16,
+        "topic": "Control Flow & Functions",
+        "level": "Beginner",
+        "type": "Practice",
+        "question": "Write a function named calculate_total that takes two parameters a and b and returns their sum.",
+        "accepted_answers": [
+            "def calculate_total(a, b): return a + b",
+            "def calculate_total(a,b): return a+b",
+            "def calculate_total(a, b):\n    return a + b",
+            "def calculate_total(a,b):\n    return a+b"
+        ],
+        "explanation": "The function receives two values and returns their sum using the + operator."
+    },
+    {
+        "id": 17,
+        "topic": "Control Flow & Functions",
+        "level": "Intermediate",
+        "type": "Quiz",
+        "question": "Inside a loop that processes records, what does continue do when a record should be skipped?",
+        "options": [
+            "Stops the entire program",
+            "Skips to the next loop iteration",
+            "Restarts the Python interpreter",
+            "Returns a value from the function"
+        ],
+        "correct_answer": "Skips to the next loop iteration",
+        "explanation": "continue skips the remaining statements in the current iteration and moves to the next one."
+    },
+    {
+        "id": 18,
+        "topic": "Control Flow & Functions",
+        "level": "Intermediate",
+        "type": "Quiz",
+        "question": "What is printed by this code?\n\nfor value in [80, 120, 150]:\n    if value > 100:\n        print(value)",
+        "options": [
+            "80",
+            "120 and 150",
+            "80, 120 and 150",
+            "Nothing"
+        ],
+        "correct_answer": "120 and 150",
+        "explanation": "The condition is True only for 120 and 150, so those two values are printed."
+    },
+    {
+        "id": 19,
+        "topic": "Control Flow & Functions",
+        "level": "Intermediate",
+        "type": "Quiz",
+        "question": "Which function call returns the value 300 if calculate_total(a, b) returns a + b?",
+        "options": [
+            "calculate_total(100, 200)",
+            "calculate_total('100', '200')",
+            "calculate_total(300)",
+            "calculate_total()"
+        ],
+        "correct_answer": "calculate_total(100, 200)",
+        "explanation": "The function needs two numeric arguments; 100 + 200 equals 300."
+    },
+    {
+        "id": 20,
+        "topic": "Control Flow & Functions",
+        "level": "Intermediate",
+        "type": "Practice",
+        "question": "Write a function named filter_high_sales that takes a list named values and returns a new list containing only values greater than 100.",
+        "accepted_answers": [
+            "def filter_high_sales(values): return [value for value in values if value > 100]",
+            "def filter_high_sales(values):\n    return [value for value in values if value > 100]",
+            "def filter_high_sales(values): return [x for x in values if x > 100]",
+            "def filter_high_sales(values):\n    return [x for x in values if x > 100]"
+        ],
+        "explanation": "The list comprehension builds a new list containing only values that satisfy the condition value > 100."
+    },
+    {
+        "id": 21,
+        "topic": "Data Handling & Visualization",
+        "level": "Intermediate",
+        "type": "Quiz",
+        "question": "Which pandas method displays the first five rows of a DataFrame named df by default?",
+        "options": [
+            "df.tail()",
+            "df.head()",
+            "df.describe()",
+            "df.info()"
+        ],
+        "correct_answer": "df.head()",
+        "explanation": "DataFrame.head() returns the first five rows by default, which is useful for a quick first look at a dataset."
+    },
+    {
+        "id": 22,
+        "topic": "Data Handling & Visualization",
+        "level": "Intermediate",
+        "type": "Quiz",
+        "question": "Which chart type is most suitable for showing how sales change month by month?",
+        "options": [
+            "Line chart",
+            "Pie chart",
+            "Histogram",
+            "Scatter plot only"
+        ],
+        "correct_answer": "Line chart",
+        "explanation": "A line chart is commonly used to show trends or changes over an ordered sequence such as time."
+    },
+    {
+        "id": 23,
+        "topic": "Data Handling & Visualization",
+        "level": "Intermediate",
+        "type": "Quiz",
+        "question": "Which pandas expression groups rows by the category column and calculates the mean of each group?",
+        "options": [
+            "df.groupby('category').mean()",
+            "df.mean('category')",
+            "df.group('category').average()",
+            "df['category'].plot()"
+        ],
+        "correct_answer": "df.groupby('category').mean()",
+        "explanation": "groupby() creates groups based on category; mean() calculates the average for numeric columns in each group."
+    },
+    {
+        "id": 24,
+        "topic": "Data Handling & Visualization",
+        "level": "Intermediate",
+        "type": "Practice",
+        "question": "Assuming pandas is imported as pd, write a command that creates a bar chart from the sales column of a DataFrame named df.",
+        "accepted_answers": [
+            "df['sales'].plot(kind='bar')",
+            "df[\"sales\"].plot(kind=\"bar\")",
+            "df['sales'].plot(kind = 'bar')",
+            "df[\"sales\"].plot(kind = \"bar\")"
+        ],
+        "explanation": "Selecting df['sales'] accesses the sales column; plot(kind='bar') displays its values as a bar chart."
+    }
+]
